@@ -1,0 +1,15 @@
+def is_prime(number):
+    """Returns True if the number is prime, otherwise False."""
+    if number <= 1:
+        return False
+    for i in range(2, int(number ** 0.5) + 1):
+        if number % i == 0:
+            return False
+    return True
+
+# Test the function
+test_num = 29
+if is_prime(test_num):
+    print(f"{test_num} is a prime number.")
+else:
+    print(f"{test_num} is not a prime number.")
